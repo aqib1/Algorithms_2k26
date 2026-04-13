@@ -29,7 +29,7 @@ public class QuickSort {
     private int lomutoPartition(int[] nums, int low, int high) {
         int pivot = nums[high];
         int i = low - 1;
-        for(int j = low; j <= high; j++) {
+        for(int j = low; j < high; j++) {
             if(nums[j] < pivot) {
                 i++;
                 swap(nums, i, j);
